@@ -15,6 +15,8 @@ author: ja
 
 2027年夏から経済学のPhDプログラムに進学する予定です。
 
+{% include protected-email.html label="メール" button="メールアドレスを表示" %}
+
 研究分野
 ------
 * 環境経済学・エネルギー経済学

@@ -1,0 +1,19 @@
+{% comment %}
+Email shown only after a click. The address is stored reversed and split, so
+the page source never contains it or an "@". Usage:
+{% include protected-email.html label="Email" button="Show email address" %}
+{% endcomment %}
+<p class="protected-email">{{ include.label }}: <a href="#" class="protected-email__reveal" data-u="3omotamayihsin" data-d="ude.ogacihcu">{{ include.button }}</a></p>
+<script>
+  document.querySelectorAll('.protected-email__reveal').forEach(function (link) {
+    link.addEventListener('click', function (event) {
+      if (link.dataset.revealed) { return; }
+      event.preventDefault();
+      var flip = function (s) { return s.split('').reverse().join(''); };
+      var address = flip(link.dataset.u) + String.fromCharCode(64) + flip(link.dataset.d);
+      link.textContent = address;
+      link.href = 'mail' + 'to:' + address;
+      link.dataset.revealed = 'true';
+    });
+  });
+</script>
