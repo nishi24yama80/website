@@ -6,3 +6,6 @@ main:
 
   - title: "CV"
     url: /files/cv.pdf
+
+  - title: "日本語"
+    url: /ja/

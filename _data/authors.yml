@@ -16,3 +16,11 @@ Name2 Name2:
   avatar      : "bio-photo.jpg"
   twitter     : "name2"
   google_plus : "Name"
+
+ja:
+  name        : "西山知樹"
+  bio         : "シカゴ大学エネルギー政策研究所（EPIC） プレドクトラル・リサーチ・プロフェッショナル"
+  avatar      : "profile.jpg"
+  location    : "シカゴ"
+  employer    : "シカゴ大学"
+  github      : "nishi24yama80"
