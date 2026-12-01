@@ -15,7 +15,7 @@ author: ja
 
 2027年夏から経済学のPhDプログラムに進学する予定です。
 
-{% include protected-email.html label="メール" button="メールアドレスを表示" %}
+{% include protected.html label="メール" button="メールアドレスを表示" %}
 
 研究分野
 ------

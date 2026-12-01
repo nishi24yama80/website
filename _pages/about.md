@@ -15,7 +15,7 @@ My research focus is mechanism design for energy and environmental problems usin
 
 I plan to start a PhD in economics in summer 2027.
 
-{% include protected-email.html label="Email" button="Show email address" %}
+{% include protected.html label="Email" button="Show email address" %}
 
 Research interests
 ------
