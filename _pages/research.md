@@ -30,7 +30,12 @@ Work in progress
 
 **Staying for Opportunity: Evidence from an In-Situ Housing Lottery in a Low-Income Community**, with [Andrew S. Griffen](https://andrew-griffen.github.io/), [Yukichi Mano](https://hri.ad.hit-u.ac.jp/html/100000119_profile_en.html), [Yasuyuki Sawada](https://sites.google.com/site/yasuyukisawadapage/main), and [Ze Wang](https://zewangemily.github.io/)
 
-**Screening in Public Procurement**, with [Ze Wang](https://zewangemily.github.io/)
+**The Price of Punctuality: Performance-Based Screening in Philippine Public Works**, with [Ze Wang](https://zewangemily.github.io/)<br>
+<a href="#abstract-procurement" class="abstract-toggle" aria-expanded="false" aria-controls="abstract-procurement">[Abstract]</a>
+
+<div id="abstract-procurement" class="paper-abstract" hidden markdown="1">
+Public works in developing countries are often late. Instead of barring contractors behind schedule from procurement auctions, a milder rule lets them bid but threatens to reject a delayed winner after the auction, so firms self-select into bidding. Using Philippine road construction auctions, we ask whether a higher risk of ex post disqualification discourages delayed contractors from bidding, and how much it raises the price by weakening competition. A regression discontinuity design at the delay threshold shows that delayed contractors bid less, mostly those that rarely won before. In a structural model of entry and bidding, the delayed firms that stay out have high costs and would rarely have won, so self-selection does little for timeliness. The gain comes from rejecting delayed winners. Moving from no screening to a complete ban cuts late delivery by about a quarter but raises the price, mainly because contracts shift to higher-cost firms.
+</div>
 
 <style>
   .paper-abstract { margin: 0.4em 0 1.2em 1.2em; font-size: 0.9em; line-height: 1.5; }
