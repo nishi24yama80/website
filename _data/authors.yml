@@ -22,3 +22,10 @@ ja:
   avatar      : "profile.jpg"
   location    : "シカゴ"
   employer    : "シカゴ大学"
+
+research:
+  name        : "Tomoki Nishiyama"
+  avatar      : "profile_drawing.jpg"
+  bio         : "Predoctoral Research Professional, Energy Policy Institute at the University of Chicago"
+  location    : "Chicago, IL"
+  employer    : "University of Chicago"
